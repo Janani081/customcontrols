@@ -1,0 +1,14 @@
+<mvc:View controllerName="customcontrols.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:custom="customcontrols.control">
+    <Page id="page" title="{i18n>title}">
+    <VBox class="sapUiSmallMargin">
+        <Text text="Custom Control Example" />
+
+        <custom:CustomButton
+            text="Save"
+            press="onCustomPress" />
+    </VBox>
+    </Page>
+</mvc:View>
